@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header id="site-header">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="messi.html">About Messi</a></li>
+                <li><a href="curry.html">About Curry</a></li>
+                <li><a href="nishida.html">About Nishida</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>GOAT Fan Survey & Contact</h1>
+
+        <form action="https://webhooksite.net/83f68ff9-be51-43a1-93b4-46b8b770f092" method="POST">
+            
+            <p>
+                <label for="fan-email">Your Email Address:</label><br>
+                <input type="email" id="fan-email" name="fan_email" required>
+            </p>
+
+            <fieldset>
+                <legend>1. Who is your favorite athlete?</legend>
+                
+                <input type="radio" id="goat-a" name="favorite_goat" value="messi" required>
+                <label for="goat-a">A. Lionel Messi</label><br>
+
+                <input type="radio" id="goat-b" name="favorite_goat" value="curry">
+                <label for="goat-b">B. Steph Curry</label><br>
+
+                <input type="radio" id="goat-c" name="favorite_goat" value="nishida">
+                <label for="goat-c">C. Yuji Nishida</label><br>
+
+                <input type="radio" id="goat-d" name="favorite_goat" value="other">
+                <label for="goat-d">D. Other:</label>
+
+                <label for="other-athlete-name">Other athlete name:</label>
+                <input type="text" id="other-athlete-name" name="other_athlete_name" placeholder="Type athlete name here">
+            </fieldset>
+
+            <p>
+                <label for="goat-reason">2. What is your reason for choosing them?</label><br>
+                <textarea id="goat-reason" name="goat_reason" rows="4" cols="40" required></textarea>
+            </p>
+
+            <p>
+                <label for="favorite-sport">3. Which sport is your favorite?</label><br>
+                <select id="favorite-sport" name="favorite_sport" required>
+                    <option value="" disabled selected>-- Select a Sport --</option>
+                    <option value="soccer">Soccer / Football</option>
+                    <option value="basketball">Basketball</option>
+                    <option value="volleyball">Volleyball</option>
+                    <option value="other">Other Sport</option>
+                </select>
+            </p>
+
+
+            <p>
+                <label for="zip-code">Your Zip Code:</label><br>
+                <input type="text" id="zip-code" name="zip_code" pattern="[0-9]{5}" title="Please enter a 5-digit zip code (e.g. 12345)">
+            </p>
+
+            <p>
+                <label for="jersey-number">Favorite Jersey Number:</label><br>
+                <input type="number" id="jersey-number" name="jersey_number">
+            </p>
+
+            <audio controls src="media/paris.mp3"></audio>
+            <!--It's an old French classical music i found on Internet Archive from a random album, it sounds like Charlie Chaplin background music-->
+
+            <p>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </p>
+
+        </form>
+
+        <video controls src="media/goldenbridge.mp4"></video>
+        <!--It's a video showing the Golden Bridge in San Francissco which is the city Steph Curry plays for-->
+    </main>
+    
+    <footer>Made by Khanh Phan</footer>
+</body>
+</html>

@@ -1,0 +1,148 @@
+/* PART 1 */
+/* Element Selector on Body*/
+body {
+    background-color: #121212;
+    color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Grouped Selector for Headings (using rems for size) */
+h1, h2, h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+h2 {
+    font-size: 2rem;
+}
+h3 {
+    font-size: 1.5rem;
+}
+
+/*ID Selector for the Header */
+#site-header {
+    background-color: #1a1a1a;
+    padding: 15px 20px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.topic-image{
+    border: 3px solid #d4af37;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    margin: 20px 0;
+}
+
+/* Descendent Selector for Nav links */
+nav a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+/* Pseudo-Class for Hover Effect */
+nav a:hover {
+    color: whitesmoke;
+    background-color: rgba(212, 175, 55, 0.1);
+    border-radius: 4px;
+}
+/* Main container for max-width and viewpoint unit */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Trying to use a viewpoint unit where it makes sense */
+h1 {
+    font-size: 3vw;
+}
+
+/* PART 2 */
+/* Flexbox for Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+/* Flexbox Card Row for index page */
+.card-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Creates 3 equal columns*/
+    gap: 1rem;
+}
+
+/* PART 3 */
+/* The Image Safety Rule */
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Mobile-First Media Queries */
+.card-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+@media (min-width: 768px) {
+    .card-row {flex-direction: row;}
+}
+
+*:focus-visible {
+    outline: 3px solid #0066cc;
+    outline-offset: 2px;
+}
+    
+/* Make ALL links and visited links high-contrast gold by default */
+.card a,
+.card a:visited {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover,
+.card a:focus-visible {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+a,
+a:visited {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+    color: #ffffff;
+    text-decoration: underline;
+}
